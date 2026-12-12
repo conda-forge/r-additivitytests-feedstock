@@ -3,7 +3,7 @@
 
 package:
   name: r-additivitytests
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 08f2f7fa5df7ad557d6ca09d3a31e985e9810d7d158e29b8c1cc87e36ad0d51d
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
